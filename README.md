@@ -1,0 +1,2 @@
+# paper_analysis
+論文からmediumやfeederやらなんやらがどのくらい使われているかを抽出してexcel表として出力する
